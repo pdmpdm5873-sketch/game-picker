@@ -19,7 +19,19 @@ questions = {
     },
     "genre": {
         "text": "장르는?",
-        "options": ["로그라이크", "샌드박스", "RPG", "FPS", "어드벤처"],
+        "options": [
+            "로그라이크",
+            "샌드박스",
+            "RPG",
+            "FPS",
+            "어드벤처",
+            "액숀",
+            "전략",
+            "시뮬레이션",
+            "퍼즐",
+            "플랫포머",
+            "카드",
+        ],
     },
 }
 
@@ -32,7 +44,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "로그라이크",
+        "genre": ["로그라이크", "액션"],
     },
     {
         "name": "Slay the Spire",
@@ -40,7 +52,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "로그라이크",
+        "genre": ["로그라이크", "전략", "카드"],
     },
     {
         "name": "Dead Cells",
@@ -48,7 +60,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "로그라이크",
+        "genre": ["로그라이크", "액션", "플랫포머"],
     },
     {
         "name": "The Binding of Isaac: Rebirth",
@@ -56,7 +68,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "로그라이크",
+        "genre": ["로그라이크", "액션"],
     },
     {
         "name": "Balatro",
@@ -64,9 +76,8 @@ games = [
         "time": "킬링타임",
         "difficulty": "보통",
         "story": "게임플레이 중심",
-        "genre": "로그라이크",
+        "genre": ["로그라이크", "전략", "카드"],
     },
-
     # 2. 샌드박스 (5개)
     {
         "name": "Stardew Valley",
@@ -74,7 +85,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "쉬움",
         "story": "게임플레이 중심",
-        "genre": "샌드박스",
+        "genre": ["샌드박스", "시뮬레이션", "RPG"],
     },
     {
         "name": "Minecraft",
@@ -82,7 +93,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "쉬움",
         "story": "게임플레이 중심",
-        "genre": "샌드박스",
+        "genre": ["샌드박스", "어드벤처"],
     },
     {
         "name": "Terraria",
@@ -90,7 +101,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "보통",
         "story": "게임플레이 중심",
-        "genre": "샌드박스",
+        "genre": ["샌드박스", "액션", "어드벤처"],
     },
     {
         "name": "Animal Crossing: New Horizons",
@@ -98,7 +109,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "쉬움",
         "story": "게임플레이 중심",
-        "genre": "샌드박스",
+        "genre": ["샌드박스", "시뮬레이션"],
     },
     {
         "name": "Factorio",
@@ -106,9 +117,8 @@ games = [
         "time": "장기플레이",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "샌드박스",
+        "genre": ["샌드박스", "시뮬레이션", "전략"],
     },
-
     # 3. RPG (5개)
     {
         "name": "The Witcher 3: Wild Hunt",
@@ -116,7 +126,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "보통",
         "story": "스토리 중심",
-        "genre": "RPG",
+        "genre": ["RPG", "액션", "어드벤처"],
     },
     {
         "name": "Elden Ring",
@@ -124,7 +134,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "RPG",
+        "genre": ["RPG", "액션"],
     },
     {
         "name": "Persona 5 Royal",
@@ -132,7 +142,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "보통",
         "story": "스토리 중심",
-        "genre": "RPG",
+        "genre": ["RPG", "전략"],
     },
     {
         "name": "Baldur's Gate 3",
@@ -140,7 +150,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "어려움",
         "story": "스토리 중심",
-        "genre": "RPG",
+        "genre": ["RPG", "전략"],
     },
     {
         "name": "Cyberpunk 2077",
@@ -148,9 +158,8 @@ games = [
         "time": "장기플레이",
         "difficulty": "보통",
         "story": "스토리 중심",
-        "genre": "RPG",
+        "genre": ["RPG", "액션", "FPS"],
     },
-
     # 4. FPS (5개)
     {
         "name": "Overwatch 2",
@@ -158,7 +167,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "보통",
         "story": "게임플레이 중심",
-        "genre": "FPS",
+        "genre": ["FPS", "액션", "전략"],
     },
     {
         "name": "Valorant",
@@ -166,7 +175,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "FPS",
+        "genre": ["FPS", "전략"],
     },
     {
         "name": "Doom Eternal",
@@ -174,7 +183,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "FPS",
+        "genre": ["FPS", "액션"],
     },
     {
         "name": "Counter-Strike 2",
@@ -182,7 +191,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "FPS",
+        "genre": ["FPS", "전략"],
     },
     {
         "name": "Apex Legends",
@@ -190,9 +199,8 @@ games = [
         "time": "킬링타임",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "FPS",
+        "genre": ["FPS", "액션"],
     },
-
     # 5. 어드벤처 (5개)
     {
         "name": "The Legend of Zelda: Breath of the Wild",
@@ -200,7 +208,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "보통",
         "story": "게임플레이 중심",
-        "genre": "어드벤처",
+        "genre": ["어드벤처", "액션", "퍼즐"],
     },
     {
         "name": "Hollow Knight",
@@ -208,7 +216,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "어려움",
         "story": "게임플레이 중심",
-        "genre": "어드벤처",
+        "genre": ["어드벤처", "액션", "플랫포머"],
     },
     {
         "name": "It Takes Two",
@@ -216,7 +224,7 @@ games = [
         "time": "장기플레이",
         "difficulty": "쉬움",
         "story": "스토리 중심",
-        "genre": "어드벤처",
+        "genre": ["어드벤처", "퍼즐"],
     },
     {
         "name": "Ori and the Will of the Wisps",
@@ -224,7 +232,7 @@ games = [
         "time": "킬링타임",
         "difficulty": "보통",
         "story": "스토리 중심",
-        "genre": "어드벤처",
+        "genre": ["어드벤처", "플랫포머"],
     },
     {
         "name": "Detroit: Become Human",
@@ -232,6 +240,6 @@ games = [
         "time": "장기플레이",
         "difficulty": "쉬움",
         "story": "스토리 중심",
-        "genre": "어드벤처",
+        "genre": ["어드벤처"],
     },
 ]
